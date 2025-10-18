@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Esteira DevOps - Documentação Técnica Completa</title>
+    <!-- Dependencies -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="text-slate-800">
+
+    <div class="flex flex-col lg:flex-row min-h-screen">
+
+        <!-- Sidebar de Navegação (Índice Fixo) -->
+        <nav class="w-full lg:w-64 bg-white border-r border-slate-200 p-6 lg:sticky lg:h-screen overflow-y-auto z-10 sticky-toc shadow-md lg:shadow-none">
+            <h2 class="text-2xl font-extrabold text-indigo-600 mb-6">📋 Índice</h2>
+            <ul id="toc-list" class="space-y-3 text-sm">
+                <li><a href="#visao-geral" class="text-slate-600 hover:text-indigo-600 transition-colors">🎯 Visão Geral</a></li>
+                <li><a href="#diagrama" class="text-slate-600 hover:text-indigo-600 transition-colors">📊 Diagramas (3 Vistas)</a></li>
+                <li><a href="#fases" class="text-slate-600 hover:text-indigo-600 transition-colors">🔄 Fases do Ciclo DevOps</a></li>
+                <li><a href="#profissionais" class="text-slate-600 hover:text-indigo-600 transition-colors">👥 Profissionais & Papéis</a></li>
+                <li><a href="#stack" class="text-slate-600 hover:text-indigo-600 transition-colors">🛠️ Stack de Ferramentas</a></li>
+                <li><a href="#devsecops" class="text-slate-600 hover:text-indigo-600 transition-colors">🔒 Práticas DevSecOps</a></li>
+                <li><a href="#dora" class="text-slate-600 hover:text-indigo-600 transition-colors">📈 Métricas DORA</a></li>
+                <li><a href="#implementacao" class="text-slate-600 hover:text-indigo-600 transition-colors">🚀 Implementação (Roadmap)</a></li>
+            </ul>
+        </nav>
+
+        <!-- Conteúdo Principal -->
+        <div id="main-content" class="flex-1 p-6 md:p-10 lg:p-12">
+            <header class="mb-12">
+                <h1 class="text-5xl md:text-6xl font-black text-slate-900 mb-4">Documentação Técnica da Esteira DevOps</h1>
+                <p class="text-xl text-slate-500">Arquitetura enterprise-grade para Integração, Entrega e Monitoramento Contínuo.</p>
+            </header>
+
+            <!-- 🎯 Visão Geral -->
+            <section id="visao-geral" class="mb-16 pb-6 border-b border-slate-200">
+                <h2 class="text-3xl font-bold text-slate-900 mb-6">🎯 Visão Geral</h2>
+                <p class="text-lg text-slate-600 mb-6">A esteira DevOps moderna integra desenvolvimento, operações e segurança em um ciclo contínuo de entrega de valor. Esta seção estabelece os princípios que guiam a arquitetura completa da pipeline.</p>
+
+                <h3 class="text-2xl font-semibold text-slate-800 mb-4">Princípios Fundamentais</h3>
+                <ul class="space-y-2 text-slate-600 list-disc list-inside">
+                    <li><strong>Automação First:</strong> Máxima automação em todas as fases para eliminar erros manuais.</li>
+                    <li><strong>Shift-Left Security:</strong> Segurança desde o início do desenvolvimento (DevSecOps).</li>
+                    <li><strong>Continuous Everything:</strong> CI/CD/CM/CT (Integration, Delivery, Monitoring, Testing).</li>
+                    <li><strong>Infrastructure as Code (IaC):</strong> Infraestrutura versionada e reproduzível (Terraform/Pulumi).</li>
+                    <li><strong>Observabilidade:</strong> Visibilidade completa do sistema em produção (Logs, Métricas, Traces).</li>
+                </ul>
+            </section>
+
+            <!-- 📊 Diagrama da Pipeline (Interativo) -->
+            <section id="diagrama" class="mb-16 pb-6 border-b border-slate-200">
+                <h2 class="text-3xl font-bold text-slate-900 mb-6">📊 Diagramas (3 Vistas)</h2>
+                <p class="text-lg text-slate-600 mb-6">Explore a arquitetura da pipeline através de três vistas essenciais: o fluxo de trabalho (Pipeline Completa), a organização dos sistemas (Componentes) e a interação no tempo (Fluxo de Sequência).</p>
+
+                <!-- Tabs de Navegação de Diagramas -->
+                <div id="diagram-tabs" class="flex border-b border-slate-300 mb-6">
+                    <button data-diagram="flow" class="diagram-tab px-4 py-2 text-sm transition-colors active">Pipeline Completa (Fluxo)</button>
+                    <button data-diagram="components" class="diagram-tab px-4 py-2 text-sm transition-colors text-slate-600 hover:text-slate-800">Arquitetura de Componentes</button>
+                    <button data-diagram="sequence" class="diagram-tab px-4 py-2 text-sm transition-colors text-slate-600 hover:text-slate-800">Fluxo de Sequência (Commit)</button>
+                </div>
+
+                <!-- Conteúdo do Diagrama -->
+                <div id="diagram-content" class="bg-white p-6 rounded-xl shadow-inner border border-slate-100 min-h-[300px]">
+                    <!-- Conteúdo dinâmico será injetado aqui -->
+                </div>
+            </section>
+
+            <!-- 🔄 Fases do Ciclo DevOps -->
+            <section id="fases" class="mb-16 pb-6 border-b border-slate-200">
+                <h2 class="text-3xl font-bold text-slate-900 mb-6">🔄 Fases do Ciclo DevOps (Visão Detalhada)</h2>
+                <p class="text-lg text-slate-600 mb-8">O ciclo de vida completo é dividido em 8 fases interconectadas, formando o Continuous Feedback Loop.</p>
+
+                <div id="phases-details-container" class="grid md:grid-cols-2 gap-8">
+                    <!-- Detalhes das Fases serão injetados aqui -->
+                </div>
+            </section>
+
+            <!-- 👥 Profissionais e Responsabilidades -->
+            <section id="profissionais" class="mb-16 pb-6 border-b border-slate-200">
+                <h2 class="text-3xl font-bold text-slate-900 mb-6">👥 Profissionais e Responsabilidades</h2>
+                <p class="text-lg text-slate-600 mb-8">O DevOps é impulsionado por papéis multifuncionais. Esta seção detalha as responsabilidades chave de cada profissional na esteira.</p>
+
+                <div id="roles-details-container" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- Detalhes dos Profissionais serão injetados aqui -->
+                </div>
+            </section>
+
+            <!-- 🛠️ Stack de Ferramentas -->
+            <section id="stack" class="mb-16 pb-6 border-b border-slate-200">
+                <h2 class="text-3xl font-bold text-slate-900 mb-6">🛠️ Stack de Ferramentas</h2>
+                <p class="text-lg text-slate-600 mb-8">A tabela abaixo consolida as principais plataformas, ferramentas e suas categorias, oferecendo um guia rápido para a seleção tecnológica.</p>
+
+                <div class="bg-white p-4 rounded-xl shadow-lg overflow-x-auto">
+                    <table id="tools-table" class="min-w-full divide-y divide-slate-200">
+                        <thead class="bg-slate-50">
+                            <tr>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-slate-500 uppercase tracking-wider">Ferramenta</th>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-slate-500 uppercase tracking-wider">Tipo</th>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-slate-500 uppercase tracking-wider">Casos de Uso</th>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-slate-500 uppercase tracking-wider">Prós/Contras</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-200 text-sm" id="tools-table-body">
+                            <!-- Conteúdo injetado -->
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- 🔒 Práticas DevSecOps -->
+            <section id="devsecops" class="mb-16 pb-6 border-b border-slate-200">
+                <h2 class="text-3xl font-bold text-slate-900 mb-6">🔒 Práticas DevSecOps (Shift-Left Security)</h2>
+                <p class="text-lg text-slate-600 mb-8">O princípio de <strong>Shift-Left Security</strong> integra verificações de segurança em cada etapa do ciclo de vida do desenvolvimento.</p>
+
+                <h3 class="text-2xl font-semibold text-slate-800 mb-4">Security Scanning ao Longo da Pipeline</h3>
+                <div id="devsecops-flow" class="p-8 bg-white rounded-xl shadow-lg border border-slate-100 grid grid-cols-2 gap-4 md:grid-cols-5 md:gap-8">
+                    <!-- Fluxo DevSecOps injetado -->
+                </div>
+
+                <h3 class="text-2xl font-semibold text-slate-800 mt-10 mb-4">Ferramentas Chave</h3>
+                <div id="devsecops-tools" class="grid md:grid-cols-3 gap-6 text-sm">
+                    <!-- Ferramentas por tipo injetadas -->
+                </div>
+            </section>
+
+            <!-- 📈 Métricas DORA -->
+            <section id="dora" class="mb-16 pb-6 border-b border-slate-200">
+                <h2 class="text-3xl font-bold text-slate-900 mb-6">📈 Métricas DORA (Performance)</h2>
+                <p class="text-lg text-slate-600 mb-8">As 4 Métricas Chave do DORA fornecem uma visão quantitativa do desempenho e estabilidade da entrega de software.</p>
+
+                <div class="grid lg:grid-cols-2 gap-8">
+                    <div class="bg-white p-6 rounded-xl shadow-lg border border-slate-100">
+                        <h3 class="text-xl font-semibold text-slate-800 mb-4 text-center">Níveis de Performance DORA (Elite vs. Alvo)</h3>
+                        <div class="chart-container">
+                            <canvas id="doraChart"></canvas>
+                        </div>
+                    </div>
+                    <div id="dora-details" class="space-y-6">
+                            <!-- Detalhes das métricas injetados -->
+                    </div>
+                </div>
+            </section>
+
+            <!-- 🚀 Implementação -->
+            <section id="implementacao" class="mb-16 pb-6">
+                <h2 class="text-3xl font-bold text-slate-900 mb-6">🚀 Implementação (Roadmap)</h2>
+                <p class="text-lg text-slate-600 mb-8">Sugestão de roadmap de 12 semanas para implementação da esteira, focado em fases de fundação, automação e otimização.</p>
+
+                <h3 class="text-2xl font-semibold text-slate-800 mb-4">Roadmap de 12 Semanas</h3>
+                <div class="space-y-4">
+                    <div class="p-4 bg-white rounded-lg shadow border-l-4 border-indigo-500">
+                        <strong class="text-lg text-indigo-700">Fase 1: Fundação (Semanas 1-3)</strong>
+                        <ul class="text-sm mt-2 text-slate-600 list-disc list-inside">
+                            <li>Escolher e configurar plataforma CI/CD (Jenkins/GitLab/GHA).</li>
+                            <li>Implementar Repositório Git Centralizado (SCM).</li>
+                            <li>Definir a Estratégia de Branching (Ex: Trunk-Based Development).</li>
+                            <li>Configurar Ferramentas de Gestão (Jira/Azure Boards).</li>
+                        </ul>
+                    </div>
+                    <div class="p-4 bg-white rounded-lg shadow border-l-4 border-blue-500">
+                        <strong class="text-lg text-blue-700">Fase 2: Automação CI (Semanas 4-7)</strong>
+                        <ul class="text-sm mt-2 text-slate-600 list-disc list-inside">
+                            <li>Automatizar Build e Testes Unitários/Integração.</li>
+                            <li>Integrar SAST/SCA (SonarQube/Snyk) no Pull Request.</li>
+                            <li>Padronizar Geração de Artefatos (Dockerfiles, Maven/Gradle).</li>
+                            <li>Configurar Artifact Repository (Nexus/Artifactory).</li>
+                        </ul>
+                    </div>
+                    <div class="p-4 bg-white rounded-lg shadow border-l-4 border-teal-500">
+                        <strong class="text-lg text-teal-700">Fase 3: Entrega Contínua (Semanas 8-12)</strong>
+                        <ul class="text-sm mt-2 text-slate-600 list-disc list-inside">
+                            <li>Implementar IaC (Terraform) para ambientes Staging/Prod.</li>
+                            <li>Automatizar Deploy (Helm/Kustomize) e Estratégias (Rolling Update/Blue-Green).</li>
+                            <li>Implementar Observabilidade (Prometheus/Grafana/ELK).</li>
+                            <li>Monitorar e otimizar as 4 métricas DORA.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <footer class="text-center py-8 border-t border-slate-200 mt-12 text-sm text-slate-500">
+                Documentação Gerada por Arquiteto de Informação e Especialista DevOps.
+            </footer>
+        </div>
+    </div>
+
+    <script src="js/data.js" defer></script>
+    <script src="js/utils.js" defer></script>
+    <script src="js/render.js" defer></script>
+    <script src="js/main.js" defer></script>
+</body>
+</html>
